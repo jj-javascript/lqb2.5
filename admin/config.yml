@@ -2,6 +2,8 @@ backend:
   name: github
   repo: lqb2/lqb2.github.io
   branch: master
+  auth_type: additions
+  base_url: https://sveltia-cms-additions.justin-raf-jimenez.workers.dev
 
 site_url: https://www.lqb2.co
 display_url: https://www.lqb2.co
